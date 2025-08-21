@@ -1,2 +1,2 @@
 these are the contents of file3
-I will be deleted
+Please add me to the master/main branch
